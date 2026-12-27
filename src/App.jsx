@@ -2,6 +2,7 @@ import React from 'react'
 import { BrowserRouter, Switch, Route } from 'react-router-dom'
 import Nav from './Components/Nav'
 import Home from './Components/Home'
+import BombRiders from './Components/BombRiders'
 import Top from './Components/Top'
 import ErrorPage from './Components/Error'
 import Loader from './Components/Loader'
@@ -29,6 +30,8 @@ const App = () => {
         <Nav />
         <Switch>
           <Route exact path="/meu-portfolio/" component={Home} />
+          <Route exact path="/meu-portfolio/bombriders" component={BombRiders} />
+          <Route exact path="/bombriders" component={BombRiders} />
           <Route component={ErrorPage} />
         </Switch>
       </BrowserRouter>
