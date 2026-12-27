@@ -90,7 +90,7 @@ const Home = () => {
               </h3>
               <div className="hero-ctas">
                 <a className="hero-primary" href="#ShortProjects">Ver projetos</a>
-                <a href="#Web3Projects">Web3 &amp; BombRiders</a>
+                <a href="#ShortProjects">Web3 &amp; BombRiders</a>
                 <a href="https://bit.ly/alexjoubertt" target="_blank" rel="noopener noreferrer">Currículo</a>
               </div>
               <ul className="hero-stats">

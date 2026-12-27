@@ -1,5 +1,5 @@
 import React from 'react'
-import AboutSrc from './img/me.jpeg'
+import AboutSrc from './img/opt/me.jpg'
 
 const ShortAbout = () => {
   const year = new Date().getFullYear()
@@ -39,7 +39,7 @@ const ShortAbout = () => {
 
             </div>
             <div id="AboutImage" data-aos="fade-down">
-              <img src={AboutSrc} alt="Error" />
+              <img src={AboutSrc} alt="Alex Joubert" loading="lazy" decoding="async" />
             </div>
           </div>
         </div>

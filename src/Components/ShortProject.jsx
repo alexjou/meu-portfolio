@@ -68,7 +68,7 @@ const ShortProject = () => {
           data-aos={prop.animate}
           id="SingleShortProject"
         >
-          <img src={prop.src} alt="Error" />
+          <img src={prop.src} alt={prop.title} loading="lazy" decoding="async" style={{aspectRatio:"16/10",objectFit:"cover",display:"block",background:"#111827"}} />
           <div id="SingleShortProjectDesc">
             <h2> {prop.title} </h2>
             <p> {prop.desc} </p>
@@ -106,9 +106,9 @@ const ShortProject = () => {
             <h2 style={{ color: '#000', textAlign: 'center' }}>{selected.title}</h2>
             <p style={{ textAlign: 'center', paddingBottom: 20, paddingTop: 10, color: '#000' }}> {selected.descMore} </p>
             {selected.gifWeb ?
-              (<img className={classes.imgWeb} src={selected.gifWeb} alt="Error" />)
+              (<img className={classes.imgWeb} src={selected.gifWeb} alt={selected.title} loading="lazy" />)
               :
-              (<img className={classes.imgCell} src={selected.gifCell} alt="Error" />)}
+              (<img className={classes.imgCell} src={selected.gifCell} alt={selected.title} loading="lazy" />)}
             {selected.link &&
               <a href={selected.link} target="_blank" rel="noopener noreferrer">
                 <Link

@@ -1,65 +1,70 @@
-import Portfolio from "./img/Portfolio.png";
-import MeuDinDin from "./img/meudindin.jpg";
+import SeedGuardImg from "./img/opt/seedguard.jpg";
+import KipuBankImg from "./img/opt/kipubank.jpg";
+import CofreImg from "./img/opt/cofre.jpg";
+import SimpleDexImg from "./img/opt/simpledex.jpg";
+import BombRidersImg from "./img/opt/bombriders.jpg";
+import Portfolio from "./img/opt/Portfolio.jpg";
+import MeuDinDin from "./img/opt/meudindin.jpg";
 import MeuDinDinGif from "./img/meudindin.gif";
 
-import Turismo from "./img/turismo.jpg";
+import Turismo from "./img/opt/turismo.jpg";
 import TurismoGif from "./img/turismo.gif";
 
-import Doclist from "./img/doclist.jpg";
+import Doclist from "./img/opt/doclist.jpg";
 import DoclistGif from "./img/doclist.gif";
 
-import BeneficiarioAppImg from "./img/caashbeneficiario.jpg";
+import BeneficiarioAppImg from "./img/opt/caashbeneficiario.jpg";
 import BeneficiarioAppGif from "./img/beneficiarioMobile.gif";
 import BeneficiarioWebGif from "./img/beneficiarioWeb.gif";
-import BeneficiarioWebImg from "./img/beneficiarioWeb.png";
+import BeneficiarioWebImg from "./img/opt/beneficiarioWeb.jpg";
 
-import CredenciadoAppImg from "./img/caashcredenciado.jpg";
+import CredenciadoAppImg from "./img/opt/caashcredenciado.jpg";
 import CredenciadoAppGif from "./img/credenciadoMobile.gif";
 import CredenciadoWebGif from "./img/credenciadoWeb.gif";
-import CredenciadoWebImg from "./img/credenciadoWeb.png";
+import CredenciadoWebImg from "./img/opt/credenciadoWeb.jpg";
 
-import Do2mepro from "./img/do2mepro.jpg";
+import Do2mepro from "./img/opt/do2mepro.jpg";
 import Do2meproGif from "./img/do2meProfessional.gif";
-import Do2meclient from "./img/do2meclient.jpg";
+import Do2meclient from "./img/opt/do2meclient.jpg";
 import Do2meclientGif from "./img/do2meClient.gif";
 
-import KakarecoImg from "./img/kakarecoWeb.png";
+import KakarecoImg from "./img/opt/kakarecoWeb.jpg";
 import KakarecoGif from "./img/kakareko.gif";
 
-import Climao from "./img/climao.png";
+import Climao from "./img/opt/climao.jpg";
 import ClimaoGif from "./img/web.gif";
 
-import FlatmatchImg from "./img/flatmatch.jpg";
+import FlatmatchImg from "./img/opt/flatmatch.jpg";
 import FlatmatchGif from "./img/flatmatch.gif";
 
-import flixImg from "./img/flix.jpg";
+import flixImg from "./img/opt/flix.jpg";
 import flixGif from "./img/flix.gif";
 
-import gbarbosaImg from "./img/gbarbosa.jpg";
+import gbarbosaImg from "./img/opt/gbarbosa.jpg";
 import gbarbosaGif from "./img/gbarbosa.gif";
 
-import guiavetImg from "./img/guiavet.png";
+import guiavetImg from "./img/opt/guiavet.jpg";
 import guiavetGif from "./img/guiavet.gif";
 
-import ioasysImg from "./img/ioasys.jpg";
+import ioasysImg from "./img/opt/ioasys.jpg";
 import ioasysGif from "./img/ioasys.gif";
 
-import monitorImg from "./img/monitor.png";
+import monitorImg from "./img/opt/monitor.jpg";
 import monitorGif from "./img/monitor.gif";
 
-import netcosImg from "./img/netcos.png";
+import netcosImg from "./img/opt/netcos.jpg";
 import netcosGif from "./img/netcos.gif";
 
-import searchImg from "./img/search.png";
+import searchImg from "./img/opt/search.jpg";
 import searchGif from "./img/search.gif";
 
-import surfmappersImg from "./img/surfmappers.jpg";
+import surfmappersImg from "./img/opt/surfmappers.jpg";
 import surfmappersGif from "./img/surfmappers.gif";
 
-import tinnovaImg from "./img/tinnova.jpg";
+import tinnovaImg from "./img/opt/tinnova.jpg";
 import tinnovaGif from "./img/tinnova.gif";
 
-import vguardImg from "./img/vguard.png";
+import vguardImg from "./img/opt/vguard.jpg";
 import vguardGif from "./img/vguard.gif";
 
 const SpData = [
@@ -271,5 +276,40 @@ const SpData = [
     animate: "fade-up",
   },
   
+  {
+    title: "SeedGuard (Web3)",
+    desc: "Guardiao de mensagens na blockchain Ethereum.",
+    descMore: "Guarde mensagens de forma segura na blockchain Ethereum. Salve e recupere textos protegidos por sua carteira, integrado ao smart contract com Solidity, Ethers.js e MetaMask. Clique no link para abrir a tela funcionando.",
+    link: "https://alexjou.github.io/portfolio-blockchain/#/seedguard",
+    src: SeedGuardImg, gifWeb: SeedGuardImg, animate: "fade-right",
+  },
+  {
+    title: "KipuBank (Web3)",
+    desc: "Banco descentralizado em ETH via smart contract.",
+    descMore: "Banco digital descentralizado: deposite, saque e consulte saldo em ETH com limite e controle via smart contract. Integrado com Solidity, Ethers.js e MetaMask. Clique no link para abrir a tela funcionando.",
+    link: "https://alexjou.github.io/portfolio-blockchain/#/kipubank",
+    src: KipuBankImg, gifWeb: KipuBankImg, animate: "fade-left",
+  },
+  {
+    title: "Cofre (Web3)",
+    desc: "Cofre digital de saldo entre contratos Ethereum.",
+    descMore: "Gerencie o saldo do cliente em um cofre digital: deposite, saque e acompanhe transacoes internas entre contratos Ethereum, com Solidity, Ethers.js e MetaMask. Clique no link para abrir a tela funcionando.",
+    link: "https://alexjou.github.io/portfolio-blockchain/#/cofre",
+    src: CofreImg, gifWeb: CofreImg, animate: "fade-right",
+  },
+  {
+    title: "SimpleDEX (Web3)",
+    desc: "DEX simples: liquidez, swaps e aprovacao de tokens.",
+    descMore: "DEX para Ethereum: adicione/remova liquidez, aprove tokens, faca swaps e veja os contratos. Frontend moderno integrado ao contrato com MetaMask e Ethers.js. Clique no link para abrir a tela funcionando.",
+    link: "https://alexjou.github.io/portfolio-blockchain/#/simpledex",
+    src: SimpleDexImg, gifWeb: SimpleDexImg, animate: "fade-left",
+  },
+  {
+    title: "BombRiders",
+    desc: "Jogo Web3 em desenvolvimento: React, Three.js e XR.",
+    descMore: "Jogo em React e Three.js com camada Web3, multiplayer, economia propria e mundo aberto em evolucao para Quest 3. Clique no link para ver a tela do projeto.",
+    link: "https://alexjou.github.io/meu-portfolio/bombriders",
+    src: BombRidersImg, gifWeb: BombRidersImg, animate: "fade-right",
+  },
 ];
 export default SpData;
