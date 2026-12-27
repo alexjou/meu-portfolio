@@ -2,8 +2,8 @@ import React from 'react'
 import SskData from './SskData'
 import Title from './Title'
 
-import ReactNative from './img/React.png'
-import Firebase from './img/Firebase.png'
+import ReactNative from './img/opt/React.jpg'
+import Firebase from './img/opt/Firebase.jpg'
 
 const ShortSkill = () => {
   const SingleShortSkill = (prop) => {
@@ -11,7 +11,7 @@ const ShortSkill = () => {
       <>
         <div data-aos-duration="400" data-aos="flip-left" id="SingleSkill">
           <div id="SingleSkillContentWrapper">
-            <img src={prop.src} alt="Error" />
+            <img src={prop.src} alt="Habilidade" loading="lazy" decoding="async" />
           </div>
         </div>
       </>

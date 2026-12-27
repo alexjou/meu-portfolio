@@ -1,5 +1,5 @@
 import React from 'react'
-import Error from './img/Error.png'
+import Error from './img/opt/Error.jpg'
 import { Link } from 'react-router-dom'
 
 const ErrorPage = () => {

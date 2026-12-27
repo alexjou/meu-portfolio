@@ -3,7 +3,6 @@ import Header from "./Header";
 import ShortAbout from "./ShortAbout";
 import ShortService from "./ShortService";
 import ShortProject from "./ShortProject";
-import Web3Projects from "./Web3Projects";
 import ShortSkill from "./ShortSkill";
 import Footer from "./Footer";
 import Subscribe from "./Subscribe";
@@ -18,7 +17,6 @@ const Home = () => {
       <Header />
       <ShortAbout />
       <ShortProject />
-      <Web3Projects />
       {/* <SliderComponent /> */}
       <ShortSkill />
       <ShortService />

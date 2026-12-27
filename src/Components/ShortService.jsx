@@ -6,7 +6,7 @@ export const SingleShortService = (prop) => {
   return (
     <div data-aos-duration="500" data-aos="fade-right" id="SingleShortService">
       <div id="ServiceImage">
-        <img src={prop.imgSrc} alt="Error" />
+        <img src={prop.imgSrc} alt={prop.title||"Servico"} loading="lazy" decoding="async" />
       </div>
       <div id="ServiceShortDesc">
         <h2> {prop.mainTitle} </h2>

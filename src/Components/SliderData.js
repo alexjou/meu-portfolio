@@ -1,6 +1,6 @@
-import slider1 from "./img/slider1.jpg";
-import slider2 from "./img/slider2.jpg";
-import slider3 from "./img/slider3.jpg";
+import slider1 from "./img/opt/slider1.jpg";
+import slider2 from "./img/opt/slider2.jpg";
+import slider3 from "./img/opt/slider3.jpg";
 
 const SliderData = [
   {

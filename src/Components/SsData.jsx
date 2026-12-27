@@ -1,9 +1,9 @@
-import DevWeb from './img/DevWeb.png'
-import Designer from './img/Designer.png'
-import DevMobile from './img/DevMobile.png'
-import Full from './img/full.png'
-import Video from './img/Video.png'
-import Guia from './img/Guia.png'
+import DevWeb from './img/opt/DevWeb.jpg'
+import Designer from './img/opt/Designer.jpg'
+import DevMobile from './img/opt/DevMobile.jpg'
+import Full from './img/opt/full.jpg'
+import Video from './img/opt/Video.jpg'
+import Guia from './img/opt/Guia.jpg'
 
 const SsData = [
   {
