@@ -1,0 +1,16 @@
+/* Tela inicial — layout fechado 2026-12-27, identidade ciano/magenta do Álex */
+#HeaderDesc .hero-kicker{color:#00fff2;letter-spacing:3px;text-transform:uppercase;font-size:.85rem;font-weight:700;margin:0 0 10px}
+#HeaderDesc h1{font-size:clamp(2.4rem,7vw,4.6rem)!important;line-height:1.05;max-width:100%;overflow-wrap:break-word}
+#HeaderDesc .hero-sub{color:#e8e8e8!important;font-size:clamp(1.05rem,2.6vw,1.35rem)!important;max-width:34rem;line-height:1.55;margin:14px 0 6px}
+#HeaderDesc .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+#HeaderDesc .hero-ctas a{margin:0!important}
+#HeaderDesc .hero-ctas a.hero-primary{background:#00e5ff!important;color:#04121a!important;font-weight:800;border-color:#00e5ff}
+#HeaderDesc .hero-ctas a.hero-primary:hover{background:#ff009d;border-color:#ff009d;color:#fff!important}
+#HeaderDesc .hero-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;list-style:none;padding:0}
+#HeaderDesc .hero-stats li{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:7px 14px;color:#fff;font-size:.92rem;background:rgba(0,0,0,.35)}
+#HeaderDesc .hero-stats strong{color:#00fff2}
+@media(max-width:640px){
+  header{background-attachment:scroll!important;background-size:cover!important;padding-top:90px!important}
+  #HeaderDesc .hero-ctas a{flex:1 1 100%;text-align:center;padding:12px 20px!important}
+  #HeaderDesc .hero-stats li{flex:1 1 42%;text-align:center}
+}

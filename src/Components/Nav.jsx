@@ -26,6 +26,9 @@ const Nav = () => {
               <a href="#ShortProjects" onClick={Navfunc}>Projetos</a>
             </li>
             <li>
+              <a href="#Web3Projects" onClick={Navfunc}>Web3</a>
+            </li>
+            <li>
               <a href="#ShortSkill" onClick={Navfunc}>Habilidades</a>
             </li>
             <li>

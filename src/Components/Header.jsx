@@ -1,5 +1,4 @@
 import React from 'react'
-import Button from '@material-ui/core/Button'
 
 const Home = () => {
   var TxtType = function (el, toRotate, period) {
@@ -78,7 +77,9 @@ const Home = () => {
         <div id="Container">
           <div id="HeaderContentWrapper">
             <div id="HeaderDesc" data-aos="fade-right">
+              <p className="hero-kicker">Álex Joubert · Recife, Brasil</p>
               <h1>Desenvolvedor de Software</h1>
+              <p className="hero-sub">Web, mobile e Web3 há mais de 5 anos. Construo produto de verdade: do desenho da tela ao sistema no ar, com 15+ projetos entregues.</p>
 
               <h3
                 className="typewrite"
@@ -87,9 +88,16 @@ const Home = () => {
               >
                 <span className="wrap">Olá, Meu nome é Álex.</span>
               </h3>
-              <Button variant="contained" color="secondary" type="button" href="https://bit.ly/alexjoubertt" target="_blank">
-                Currículo
-                </Button>
+              <div className="hero-ctas">
+                <a className="hero-primary" href="#ShortProjects">Ver projetos</a>
+                <a href="#Web3Projects">Web3 &amp; BombRiders</a>
+                <a href="https://bit.ly/alexjoubertt" target="_blank" rel="noopener noreferrer">Currículo</a>
+              </div>
+              <ul className="hero-stats">
+                <li><strong>5+</strong> anos de experiência</li>
+                <li><strong>15+</strong> projetos entregues</li>
+                <li><strong>Web · Mobile · Web3</strong></li>
+              </ul>
             </div>
           </div>
         </div>
