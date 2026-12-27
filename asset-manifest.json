@@ -1,17 +1,17 @@
 {
   "files": {
-    "main.css": "/meu-portfolio/static/css/main.7959e068.chunk.css",
-    "main.js": "/meu-portfolio/static/js/main.799d39a7.chunk.js",
-    "main.js.map": "/meu-portfolio/static/js/main.799d39a7.chunk.js.map",
-    "runtime-main.js": "/meu-portfolio/static/js/runtime-main.5e47a919.js",
-    "runtime-main.js.map": "/meu-portfolio/static/js/runtime-main.5e47a919.js.map",
-    "static/css/2.ae9e5f60.chunk.css": "/meu-portfolio/static/css/2.ae9e5f60.chunk.css",
-    "static/js/2.02fd937c.chunk.js": "/meu-portfolio/static/js/2.02fd937c.chunk.js",
-    "static/js/2.02fd937c.chunk.js.map": "/meu-portfolio/static/js/2.02fd937c.chunk.js.map",
+    "main.css": "/meu-portfolio/static/css/main.0868199c.chunk.css",
+    "main.js": "/meu-portfolio/static/js/main.2e6bbc44.chunk.js",
+    "main.js.map": "/meu-portfolio/static/js/main.2e6bbc44.chunk.js.map",
+    "runtime-main.js": "/meu-portfolio/static/js/runtime-main.9ccac301.js",
+    "runtime-main.js.map": "/meu-portfolio/static/js/runtime-main.9ccac301.js.map",
+    "static/css/2.30fbed10.chunk.css": "/meu-portfolio/static/css/2.30fbed10.chunk.css",
+    "static/js/2.f5b5819f.chunk.js": "/meu-portfolio/static/js/2.f5b5819f.chunk.js",
+    "static/js/2.f5b5819f.chunk.js.map": "/meu-portfolio/static/js/2.f5b5819f.chunk.js.map",
     "index.html": "/meu-portfolio/index.html",
-    "static/css/2.ae9e5f60.chunk.css.map": "/meu-portfolio/static/css/2.ae9e5f60.chunk.css.map",
-    "static/css/main.7959e068.chunk.css.map": "/meu-portfolio/static/css/main.7959e068.chunk.css.map",
-    "static/js/2.02fd937c.chunk.js.LICENSE.txt": "/meu-portfolio/static/js/2.02fd937c.chunk.js.LICENSE.txt",
+    "static/css/2.30fbed10.chunk.css.map": "/meu-portfolio/static/css/2.30fbed10.chunk.css.map",
+    "static/css/main.0868199c.chunk.css.map": "/meu-portfolio/static/css/main.0868199c.chunk.css.map",
+    "static/js/2.f5b5819f.chunk.js.LICENSE.txt": "/meu-portfolio/static/js/2.f5b5819f.chunk.js.LICENSE.txt",
     "static/media/Angular.765139fa.png": "/meu-portfolio/static/media/Angular.765139fa.png",
     "static/media/Boostrap.f132cb79.png": "/meu-portfolio/static/media/Boostrap.f132cb79.png",
     "static/media/Designer.1cb16fbd.png": "/meu-portfolio/static/media/Designer.1cb16fbd.png",
@@ -86,10 +86,10 @@
     "static/media/web.9d41d560.gif": "/meu-portfolio/static/media/web.9d41d560.gif"
   },
   "entrypoints": [
-    "static/js/runtime-main.5e47a919.js",
-    "static/css/2.ae9e5f60.chunk.css",
-    "static/js/2.02fd937c.chunk.js",
-    "static/css/main.7959e068.chunk.css",
-    "static/js/main.799d39a7.chunk.js"
+    "static/js/runtime-main.9ccac301.js",
+    "static/css/2.30fbed10.chunk.css",
+    "static/js/2.f5b5819f.chunk.js",
+    "static/css/main.0868199c.chunk.css",
+    "static/js/main.2e6bbc44.chunk.js"
   ]
 }
